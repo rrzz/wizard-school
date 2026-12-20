@@ -20,3 +20,11 @@ To play, use the matching **VPX 10.9 Sound - DMD Update** package. The VPX and D
 | Extracted VBS | `f63d16354063a6f4d9713ff95066506d282ca78dcd32e6c4fcb2e44f6f0d885b` |
 
 The VBS retains the exact line endings stored in the table. The playable package supplies the geometry, embedded sounds and backglass.
+
+## Later display work
+
+[December 20 presentation sources](motion/) include the award scheduler, transition runtime, Three.js preprocessor and an independently runnable renderer. These are recovered development modules. The December 19 table script above does **not** have the later runtime integrated.
+
+[Watch the earlier Pass 3 replays](https://wizard-school-replays.sprightlysalmon5.chatgpt.site/) to see how the DMD and CinemaGI interact. The fixed caption layout came after those recordings.
+
+The tag [v0.0.10-dmd-source](https://github.com/rrzz/wizard-school/tree/v0.0.10-dmd-source) preserves the release export before the additional motion sources.
