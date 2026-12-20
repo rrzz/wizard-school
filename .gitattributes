@@ -1,0 +1,7 @@
+*.vbs -text
+*.gif binary
+*.png binary
+*.rgba binary
+*.fnt -text
+*.ini -text
+*.nix -text

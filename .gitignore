@@ -1,0 +1,10 @@
+*.vpx
+*.directb2s
+*.zip
+__pycache__/
+node_modules/
+*.log
+logs/
+render-profile/
+.venv/
+build/

@@ -1,0 +1,78 @@
+Wizard School 2026 r2z2
+Version 0.0.10 | VPX 10.9 Sound edition
+
+Install
+Extract the entire ZIP into one folder.
+Open Wizard School v0.0.10 r2z2 2026 - VPX 10.9 Sound - DMD Update.vpx in VPX.
+Keep the VPX, INI, NIX and DIRECTB2S together with matching base names.
+
+Files
+.vpx  Playable table, three rule cards, mechanical sounds and game audio.
+.ini  Neutral color grade, 90% brightness and reflections.
+.nix  VPX 10.9 LCD layout for the DMD (ScoreView) screen.
+.directb2s  Backglass art for a second screen (B2S plugin in VPX 10.9,
+           or the B2S Backglass Server).
+           Backglass by Mason.
+hp-display/  Keep this entire folder beside the VPX for the animated display.
+  scenes/                    Animated DMD scenes with timed callouts.
+  cinema-hp-*.fnt and .png   Live labels and awards.
+  harry-p.fnt and .png       Score, mode and callout lettering.
+  harry-p-shot.fnt and .png  Larger shot instructions.
+  harryp-readme.txt          Original font notes.
+
+School and Wizard Travel
+Full years include six new routes. Short keeps its original lessons and exams.
+Start with the right spinner and scoop. After Full-year
+O.W.L.s, earn 50 spins across any spinners to relight the school scoop.
+After Short, one right spin still works. Wizard Travel grants Geminio at
+stops 1, 3, 5 and 7. Stop 2 lights an extra ball and 4 starts Extra Credit
+Mania. Special and Victory laps mark progress without extra points.
+
+Display and sound
+VPX 10.9: FlexDMD supplies the pixels. Nixie draws the LCD on the DMD
+(ScoreView) screen. Enable the FlexDMD and Nixie plugins.
+Backglass: enable the B2S plugin. The art shows on the Backglass screen.
+Full DMD (16:9 DMD screen): the backglass file includes a full-DMD frame with
+the LCD inside it. To use it, give the ScoreView renderer
+"B2S Backglass & FullDMD" a higher priority than "Nixie"
+(INI: [ScoreView] Priority.B2S = 20). Real DMDs keep the plain LCD by default.
+Screens follow your own VPX Display Settings. The INI does not change them.
+Desktop: turn on ScoreView in Display Settings (for example embedded in the
+playfield) to see the LCD.
+VPX 10.8: Install FlexDMD for the external display.
+F12 > DMD font: Standard (default) or Harry P.
+Missing hp-display folder: the LCD uses the standard FlexDMD font.
+F12 > TextDMD: On shows the older text HUD on the playfield (score, mode,
+next shot, callouts), for setups without a DMD screen.
+F12 > Game audio: On by default. All sounds are embedded in the VPX.
+
+Instant Info
+Cradle a single ball on either lower flipper for six seconds to open the
+Ministry of Magic's Office of Student Records on the DMD. Tap the other
+flipper for the next page or hold it to scroll. Release the cradle to play.
+The clock keeps running. Urgent instructions take priority.
+
+Wizard Travel
+Make another major shot or Diagon within 3.5 seconds to earn a combo credit.
+Repeating a shot counts, including the upper loop. Reach eight credits to
+light the scoop, then six more after each collection. Multiball pauses Travel
+combos. Golden Trio jackpot combos score separately.
+
+Playtest settings
+For the full lighting pass, use Cinematic lighting set to Full, Environment
+effects set to Story, and Playfield GI at 100%. Reflections are enabled.
+Downhill pull defaults to 100%. Lower settings are available for mobile play.
+
+F12 lets you change each flipper strength from 1500 to 4000 in steps of 25.
+The defaults are 2300 lower left, 2950 lower right, 3100 upper left and
+2800 upper right. Changes apply during play and leave ramp-up and friction
+unchanged.
+
+F12 > Tester defaults to Off. Turn it on to repeat Ball 1 after each turn.
+You keep your score and game progress. Ball saves and multiball work as
+usual. Turn Tester off to resume normal ball progression.
+
+Debug log starts on. F12 can turn it off. For a bug report keep the matching
+ball and rules CSVs from the same session. Look in user/OriginalTable-VPX/logs
+beside the table on Standalone, or %LOCALAPPDATA%\OriginalTable-VPX\logs
+on Windows with native scripting.

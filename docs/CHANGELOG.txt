@@ -1,0 +1,98 @@
+Wizard School | VPX 10.9 Sound | December 19, 2026
+
+- Updated 128 illustrated DMD animations, including Quidditch, spells, potions, awards and the opening sequence.
+- Preserved gameplay timing and live text. All effects are rendered in advance.
+- Extract the entire hp-display folder with this table to see the new animations.
+
+WIZARD SCHOOL v0.0.10 r2z2 2026
+Competitive changelog  |  December 14, 2026 at 3:00 AM ET to December 16
+
+WIZARD TRAVEL  /  Repeat your most reliable shot
+
+The old three-shot qualification is gone. In single-ball play, the first
+shot opens a 3.5-second window. Each timely follow-up resets the clock,
+earns one Travel credit and pays 2.5M on top of the 1M shot value.
+Repeats count, including consecutive upper ramp loops.
+
+Eligible shots are the left, center, upper and Library ramps, Grand
+Staircase, inner loop, right orbit and Diagon Alley center lane.
+
+- Nine shots in one chain earn 29M before multipliers and mode awards.
+  That's one opener and eight links, enough to light the first scoop.
+- You can also build those eight credits across shorter chains. A timeout
+  breaks the chain, but you keep the credits. Multiball pauses new links.
+- After each scoop collection, earn six more credits to relight Travel.
+  Collect promptly. Links made while lit won't shorten the next climb.
+- Stops 1, 3, 5 and 7 give 30 seconds of Geminio at 2x, 3x, 4x and 4x.
+  Reaching stop 2 at the scoop lights Extra Ball and pays a fixed 7.5M.
+  A spotted advance skips that payout. Stop 4 starts 30 seconds of
+  Extra Credit Mania. Stops 6 and 8 award Special and Victory Laps.
+
+EXTRA CREDIT  /  Change books without losing the bank
+
+All books now share one end-of-ball payout. The base starts at 1.5M and
+rises 500K per paid turn to 3M. Shoot Again advances it. A ball save
+keeps the current bank and base.
+
+- Hold the left flipper and press Action before plunging to change books.
+  The under-flipper shot changes books during play.
+- Matching shots bank 25K. Catch the Snitch with Quidditch selected or
+  open Ollivanders with Diagon Alley selected to bank 1M instead.
+- HARRY lanes and slings add 500, rising by 50 to 1,000 per hit. Inner
+  loop and right orbit entries start at 100 and rise by 25 to 300.
+- Each Library ramp adds 1x up to 10x. The Library multiplier applies
+  once to the entire bank. Geminio doesn't multiply Extra Credit.
+  A 1.5M base plus a 1M Snitch at 4x Library pays 10M before other hits.
+
+EXPLORE HOGWARTS  /  Watch the Super value
+
+From the opening banner colors, shoot center ramp, Staircase, Staircase.
+The first two shots collect red and blue pairs. The third starts Explore.
+On later starts, center collects locations and Staircase collects houses.
+
+Four different jackpots pay 1M, 1.1M, 1.2M and 1.3M. The Super then moves
+every 3.5 seconds, cycling through 12.5M, 18.75M, 12.5M and 25M. If Explore
+ends first, the shot and value freeze. Hit that shot with no main mode
+running to collect the Super and the Ring.
+
+SCHOOL YEARS AND O.W.L.s
+
+- An unfinished timed lesson carries its progress and remaining time to
+  the next ball. The clock resumes on launch. The Second Task 1 requires
+  four different arrows.
+- Each whole second left pays 50K plus 500 per prior consecutive success.
+  Finishing with 10 seconds left after two wins pays 510K before Geminio.
+- Shoot five different red arrows to light the O.W.L.s Super. Collecting
+  it resets the arrows. After Full-year O.W.L.s, combine 50 spins across
+  any spinners to relight School. Short still takes one right spin.
+
+MODE ROUTES
+
+- Deathly Hallows uses red for Wand, blue for Cloak and purple for Stone.
+  Yellow shots at the scoop, cauldron and under-flipper add 0.25x each
+  up to 8x. The center lane now builds Wand.
+- Fawkes rescue includes the scoop and center lane. Repeat your three
+  rescue shots during the 10-second victory lap.
+- Death Eater Frenzy also accepts the under-flipper shot and right spinner.
+
+FINALE  /  Revised opening six stages, in order
+
+Diary    Right spinner, then scoop.
+Ring     Three purple shots, then a separate right orbit.
+Locket   Pink target, center ramp, pink target, center ramp, center lane.
+Cup      Upper ramp, center ramp, Staircase, left ramp.
+Diadem   First blue group, second blue group, inner loop, scoop.
+Harry    Three red shots, then under-flipper. Reds move every 4 seconds.
+
+BALL CONTROL AND FEEDBACK
+
+- Recheck upper-right flipper timing for Under Flipper and Death Eater.
+  Button plunges now draw back at the native plunger's pace. Listen for
+  the echo to anticipate the cauldron return.
+- Death Eater fastballs keep their launch speed. The fix targets the
+  frame hitch that could hide the first part of the return. Airborne
+  balls now deflect off both jet caps to prevent a trap under the caps.
+- Paired arrows show lesson and mode objectives together. Blinking
+  Horcruxes are ready to collect. Solid red means collected. The display
+  shows live combo progress and separates Extra Credit and Quidditch
+  awards in the end-of-ball recap.
